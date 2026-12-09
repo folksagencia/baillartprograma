@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Baillart | A Mais Bela das Feras</title>
-<meta name="description" content="Programa infantil do espetáculo A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
+<meta name="description" content="Espetáculo infantil A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
 <meta name="theme-color" content="#f4e6c8">
 <!-- Prévia de link (WhatsApp, Instagram, Facebook). Se o endereço na Vercel for outro, troque https://baillart-programa.vercel.app/ em todas as linhas abaixo -->
 <link rel="canonical" href="https://baillart-programa.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Baillart Academia de Dança">
 <meta property="og:title" content="Baillart | A Mais Bela das Feras">
-<meta property="og:description" content="Programa infantil do espetáculo A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
+<meta property="og:description" content="Espetáculo infantil A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
 <meta property="og:url" content="https://baillart-programa.vercel.app/">
 <meta property="og:image" content="https://baillart-programa.vercel.app/img/og-capa.jpg?v=9">
 <meta property="og:image:secure_url" content="https://baillart-programa.vercel.app/img/og-capa.jpg?v=9">
@@ -22,7 +22,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Baillart | A Mais Bela das Feras">
-<meta name="twitter:description" content="Programa infantil do espetáculo A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
+<meta name="twitter:description" content="Espetáculo infantil A Mais Bela das Feras. Dias 22 e 23 de dezembro, no Teatro RioMar Fortaleza.">
 <meta name="twitter:image" content="https://baillart-programa.vercel.app/img/og-capa.jpg?v=9">
 <link rel="icon" type="image/png" href="img/marca_ba-vinho.png">
 <link rel="preload" as="image" href="img/A_MAIS_BELA_DAS_FERAS_-_POSTER_PRINCIPAL.jpg?v=2" fetchpriority="high">
@@ -151,11 +151,13 @@ a{color:inherit}
 .glass .beam{position:absolute;inset:0;overflow:hidden;pointer-events:none}
 .glass .beam::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:40%;background:linear-gradient(100deg,transparent,rgba(255,244,210,.5),transparent);transform:translateX(-120%) skewX(-16deg);animation:beam 8s ease-in-out infinite;will-change:transform}
 @keyframes beam{0%,20%{transform:translateX(-120%) skewX(-16deg)}75%,100%{transform:translateX(320%) skewX(-16deg)}}
-.glass .card{position:relative;z-index:1;max-width:520px;margin:0 auto;background:rgba(255,250,238,.93);border:1px solid rgba(169,123,37,.45);border-radius:180px 180px 22px 22px;padding:clamp(44px,7vw,64px) clamp(20px,5vw,44px) 30px;box-shadow:var(--shadow);text-align:center}
+.glass .card{position:relative;z-index:1;max-width:620px;margin:0 auto;background:rgba(255,250,238,.93);border:1px solid rgba(169,123,37,.45);border-radius:180px 180px 22px 22px;padding:clamp(44px,7vw,64px) clamp(20px,5vw,44px) 30px;box-shadow:var(--shadow);text-align:center}
 .mark-t img{width:min(100%,300px);margin:0 auto}
-.syn{margin-top:18px;border:1.5px dashed #e8875a;border-radius:14px;padding:12px 14px;background:#fff8f2;display:grid;gap:10px;justify-items:center}
-.syn p{font-size:14px;color:#7a3413;line-height:1.5}
-.syn q{font-style:italic;font-weight:700}
+.syn{margin-top:22px;text-align:left;color:#3f3a35}
+.syn p.end{text-align:center}
+.syn p{font-size:16px;line-height:1.7;margin-top:12px;text-wrap:pretty}
+.syn p.lead{margin-top:0;font-size:18px;line-height:1.6;color:var(--slate);font-weight:600}
+.syn p.end{margin-top:20px;padding-top:18px;border-top:1px solid rgba(169,123,37,.35);font-family:var(--title);font-weight:700;color:var(--wine);font-size:18px;line-height:1.45}
 
 /* ---------- agradecimentos ---------- */
 .letter{position:relative;max-width:780px;margin:30px auto 0;background:var(--card);border:1px solid rgba(169,123,37,.35);border-radius:6px 6px 24px 24px;padding:clamp(26px,5vw,52px) clamp(26px,5vw,52px) clamp(44px,6vw,60px);box-shadow:var(--shadow);font-size:16.5px;line-height:1.78;text-align:justify;hyphens:manual;-webkit-hyphens:manual}
@@ -177,7 +179,10 @@ a{color:inherit}
 .pc .b{transform:rotateY(180deg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(170deg,#fffaf0,#f6e3bd)}
 .pc.rv{opacity:0;transform:translateY(24px) scale(.96)}
 .pc.rv.vis{opacity:1;transform:none;transition:opacity .6s var(--d,0s),transform .7s var(--ease) var(--d,0s)}
-.ph{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#fbf1dc,#efd9a9);box-shadow:inset 0 0 0 2px rgba(169,123,37,.55),inset 0 0 0 7px #fbf4e6,inset 0 0 0 8px rgba(169,123,37,.35);display:grid;place-items:center;align-content:center;gap:4px;color:var(--gold)}
+.fr{position:relative;isolation:isolate;overflow:hidden;padding:5px;border-radius:16px;background:linear-gradient(150deg,#f3dfa6,#a2741e 35%,#fff1c4 55%,#a2741e 80%,#e6c47a);box-shadow:0 6px 14px -8px rgba(105,62,8,.5)}
+.fr::before{content:"";position:absolute;z-index:0;left:50%;top:50%;width:170%;aspect-ratio:1;margin:-85% 0 0 -85%;background:conic-gradient(transparent 0 58%,#fff6d0 64%,#ffffff 68%,#ffe08a 72%,transparent 80%);animation:rot 4.5s linear infinite paused;animation-delay:var(--fd,0s)}
+.fr.on::before{animation-play-state:running}
+.ph{position:relative;z-index:1;aspect-ratio:1;border-radius:11px;overflow:hidden;background:linear-gradient(160deg,#fbf1dc,#efd9a9);display:grid;place-items:center;align-content:center;gap:4px;color:var(--gold)}
 .ph svg{width:30%;height:auto}
 .ph em{font-style:normal;font-family:var(--title);font-weight:700;font-size:13px;letter-spacing:2px}
 .pc .ph .todo{position:absolute;z-index:2;top:12px;left:50%;transform:translateX(-50%);font-size:10.5px;line-height:1;padding:6px 9px;margin:0;color:#fff;display:inline-flex}
@@ -328,7 +333,7 @@ mark{background:#ffd9df;color:var(--wine);border-radius:4px;padding:0 2px;font-w
   .glass{padding:52px 22px}
   .glass .card{border-radius:150px 150px 18px 18px;padding:40px 18px 20px}
   .mark-t img{width:min(100%,200px)}
-  .syn{padding:10px 12px;gap:8px}.syn p{font-size:13px}
+  .syn p{font-size:14px;line-height:1.6;margin-top:10px}.syn p.lead{font-size:15px}.syn p.end{font-size:15px;margin-top:16px;padding-top:14px}
   .todo{font-size:10px;padding:6px 9px}
   .hint{font-size:13.5px;margin-top:10px}
   .todo-note{font-size:13px;padding:10px 12px;margin-top:14px;border-width:1.5px}
@@ -337,7 +342,7 @@ mark{background:#ffd9df;color:var(--wine);border-radius:4px;padding:0 2px;font-w
   .seal{width:44px;height:44px;margin-left:-22px;bottom:-22px}.seal svg{width:21px}
   .cast{gap:10px;margin-top:20px}
   .pc .f,.pc .b{padding:7px 7px 12px;border-radius:16px}
-  .ph{border-radius:11px}.ph em{font-size:11px}
+  .fr{padding:4px;border-radius:13px}.ph{border-radius:9px}.ph em{font-size:11px}
   .pc .ph .todo{font-size:9px;padding:5px 7px;top:9px}
   .pc .f b,.pc .b b{font-size:13.5px;margin-top:9px}
   .pc .f span{font-size:12.5px;margin-top:4px}
@@ -403,7 +408,7 @@ document.addEventListener('DOMContentLoaded',open);I.addEventListener('click',op
   <div class="petals" id="petals" aria-hidden="true"><span style="left:1.6%;animation-duration:10.91s;animation-delay:-5.59s;scale:0.64;--dx:87px"></span><span style="left:8.8%;animation-duration:13.5s;animation-delay:-1.44s;scale:0.72;--dx:-28px"></span><span style="left:18.8%;animation-duration:10.42s;animation-delay:-14.55s;scale:0.83;--dx:94px"></span><span style="left:25.5%;animation-duration:11.34s;animation-delay:-5.96s;scale:1.12;--dx:97px"></span><span style="left:36.1%;animation-duration:10.3s;animation-delay:-12.46s;scale:0.91;--dx:-16px"></span><span style="left:42.9%;animation-duration:10.87s;animation-delay:-14.12s;scale:0.77;--dx:-4px"></span><span style="left:50.3%;animation-duration:13.43s;animation-delay:-12.99s;scale:0.65;--dx:-34px"></span><span style="left:60.9%;animation-duration:13.71s;animation-delay:-8.06s;scale:0.89;--dx:30px"></span><span style="left:68.7%;animation-duration:15.54s;animation-delay:-10.21s;scale:0.74;--dx:-4px"></span><span style="left:78.2%;animation-duration:11.46s;animation-delay:-6.81s;scale:0.89;--dx:37px"></span><span style="left:86.6%;animation-duration:11.73s;animation-delay:-0.32s;scale:0.66;--dx:57px"></span><span style="left:92.1%;animation-duration:12.05s;animation-delay:-1.07s;scale:0.83;--dx:-31px"></span><i style="left:3.8%;animation-duration:2.89s;animation-delay:0.31s;scale:0.89;--dx:29px;--r:544deg"></i><i style="left:10.1%;animation-duration:3.16s;animation-delay:0.02s;scale:0.76;--dx:9px;--r:482deg"></i><i style="left:18.7%;animation-duration:2.28s;animation-delay:0.26s;scale:0.89;--dx:54px;--r:385deg"></i><i style="left:26.4%;animation-duration:3.26s;animation-delay:0.12s;scale:1.26;--dx:30px;--r:326deg"></i><i style="left:33.5%;animation-duration:2.79s;animation-delay:0.08s;scale:0.87;--dx:3px;--r:443deg"></i><i style="left:40.0%;animation-duration:3.25s;animation-delay:0.03s;scale:0.97;--dx:80px;--r:382deg"></i><i style="left:50.0%;animation-duration:3.18s;animation-delay:0.3s;scale:0.87;--dx:46px;--r:423deg"></i><i style="left:56.6%;animation-duration:2.66s;animation-delay:0.08s;scale:0.75;--dx:-22px;--r:358deg"></i><i style="left:64.1%;animation-duration:2.21s;animation-delay:0.29s;scale:0.81;--dx:12px;--r:242deg"></i><i style="left:69.1%;animation-duration:2.84s;animation-delay:0.21s;scale:0.89;--dx:-28px;--r:593deg"></i><i style="left:80.3%;animation-duration:3.34s;animation-delay:0.23s;scale:1.14;--dx:56px;--r:588deg"></i><i style="left:87.6%;animation-duration:2.67s;animation-delay:0.14s;scale:0.76;--dx:42px;--r:271deg"></i><i style="left:92.2%;animation-duration:3.38s;animation-delay:0.15s;scale:0.77;--dx:-47px;--r:292deg"></i><b style="left:2.02%;top:17.31%;animation-duration:2.43s;animation-delay:-2.55s"></b><b style="left:4.45%;top:80.94%;animation-duration:3.61s;animation-delay:-3.41s"></b><b style="left:26.22%;top:34.57%;animation-duration:3.04s;animation-delay:-3.51s"></b><b style="left:83.5%;top:91.39%;animation-duration:3.27s;animation-delay:-2.06s"></b><b style="left:10.24%;top:12.99%;animation-duration:2.99s;animation-delay:-2.94s"></b><b style="left:81.57%;top:18.21%;animation-duration:2.25s;animation-delay:-0.2s"></b><b style="left:52.71%;top:16.9%;animation-duration:3.45s;animation-delay:-3.89s"></b><b style="left:52.7%;top:90.11%;animation-duration:4.19s;animation-delay:-1.22s"></b><b style="left:27.07%;top:36.27%;animation-duration:2.58s;animation-delay:-0.91s"></b><b style="left:53.13%;top:72.56%;animation-duration:2.96s;animation-delay:-3.11s"></b><b style="left:79.91%;top:90.67%;animation-duration:4.16s;animation-delay:-0.78s"></b><b style="left:80.56%;top:69.11%;animation-duration:2.72s;animation-delay:-1.93s"></b><b style="left:36.13%;top:6.55%;animation-duration:2.26s;animation-delay:-2.88s"></b><b style="left:26.88%;top:64.94%;animation-duration:4.4s;animation-delay:-2.21s"></b></div>
   <div class="wrap">
     <img class="ba-mark" src="img/marca_ba-azul.png" alt="Baillart Academia" width="150" height="88">
-    <div class="kicker">PROGRAMA INFANTIL</div>
+    <div class="kicker">ESPETÁCULO INFANTIL</div>
     <h1 class="poster" id="arch"><img src="img/A_MAIS_BELA_DAS_FERAS_-_POSTER_PRINCIPAL.jpg?v=2" alt="A MAIS BELA DAS FERAS – pôster do espetáculo da Baillart Academia" width="1080" height="1440" fetchpriority="high"></h1>
   </div>
 </header>
@@ -414,10 +419,7 @@ document.addEventListener('DOMContentLoaded',open);I.addEventListener('click',op
     <div class="card rv">
       <h2 class="mark-t"><img src="img/marca_do_festival.png" alt="A MAIS BELA DAS FERAS" width="689" height="266" loading="lazy"></h2>
       <svg class="orn" data-orn></svg>
-      <div class="syn">
-        <span class="todo">Aguardando o texto de apresentação</span>
-        <p>No documento enviado, este espaço está apenas com a anotação: <q>Falta só o texto.</q></p>
-      </div>
+      <div class="syn"><p class="lead">Inspirado no clássico “A Bela e a Fera”, o espetáculo infantil da Baillart Academia convida o público a mergulhar em um universo de magia, fantasia e emoção através da dança.</p><p>Mais do que contar uma história, o espetáculo proporciona às crianças a oportunidade de vivenciar a magia do palco, explorar a imaginação, desenvolver a autoconfiança e descobrir novas formas de expressar seus sentimentos.</p><p>Cada coreografia é uma oportunidade de aprendizado, superação e descoberta, respeitando a individualidade e valorizando o protagonismo dos pequenos bailarinos.</p><p>O espetáculo celebra a infância e o poder transformador da arte, proporcionando experiências afetivas e memórias que vão muito além do palco.</p><p class="end">Uma experiência em que os alunos não apenas dançam um conto de fadas, mas se tornam protagonistas da sua própria história.</p></div>
     </div>
   </section>
 
@@ -431,7 +433,6 @@ document.addEventListener('DOMContentLoaded',open);I.addEventListener('click',op
     <h2 class="h rv">PERSONAGENS</h2>
     <svg class="orn" data-orn></svg>
     <p class="hint rv">Toque em um personagem para ver em quais cenas ele aparece.</p>
-    <div class="todo-note rv"><span class="todo">A preencher</span><span>Os <b>18 quadros de foto</b> aguardam as fotos do elenco.</span></div>
     <div class="cast" id="cast"></div>
   </section>
 
@@ -602,8 +603,8 @@ $('#cast').innerHTML = DATA.personagens.map((p, i) => {
   return `<div class="pc rv" style="--d:${(i % 4) * .07}s" role="button" tabindex="0" aria-label="${esc(p.role)}: ${esc(p.names)}. Toque para ver as cenas">
     <div class="in">
       <div class="f">
-        <div class="ph"><span class="todo">Foto a enviar</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-rose"/></svg><em>Foto ${p.n}</em>
-          <img data-src="img/personagens/foto-${pad(p.n)}.jpg" alt="${esc(p.role)}: ${esc(p.names)}" hidden><i class="turn" aria-hidden="true"><svg viewBox="0 0 24 24" ${P}><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg></i></div>
+        <div class="fr"><div class="ph"><span class="todo">Foto a enviar</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-rose"/></svg><em>Foto ${p.n}</em>
+          <img data-src="img/personagens/foto-${pad(p.n)}.jpg" alt="${esc(p.role)}: ${esc(p.names)}" hidden><i class="turn" aria-hidden="true"><svg viewBox="0 0 24 24" ${P}><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5"/></svg></i></div></div>
         <b>${esc(p.role)}</b><span>${esc(p.names)}</span>
       </div>
       <div class="b">
@@ -613,6 +614,9 @@ $('#cast').innerHTML = DATA.personagens.map((p, i) => {
       </div>
     </div>
   </div>`; }).join('');
+$$('.fr').forEach((f, i) => f.style.setProperty('--fd', (-(i * .37) % 4.5).toFixed(2) + 's'));
+const ioFr = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('on', e.isIntersecting && !reduce)), { rootMargin: '100px 0px' });
+$$('.fr').forEach(f => ioFr.observe(f));
 $$('.ph img').forEach(img => {
   img.addEventListener('load', () => { img.hidden = false; const t = img.parentNode.querySelector('.todo'); if (t) t.remove(); });
   img.addEventListener('error', () => img.remove());

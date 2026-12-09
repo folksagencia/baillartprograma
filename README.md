@@ -9,10 +9,9 @@ Site estático: um `index.html`, sem build.
 3. Framework Preset: **Other**. Build Command e Output Directory: deixe em branco.
 4. Deploy. Cada novo commit publica sozinho.
 
-## O que falta preencher
-- **Texto do espetáculo**: no `index.html`, procure `Falta só o texto.` e troque pelo texto final.
-- **Fotos dos personagens**: salve em `img/personagens/` com os nomes abaixo (quadradas, ~800×800, .jpg).
-  A foto aparece sozinha no quadro e o selo "Foto a enviar" some.
+## Fotos dos personagens
+Todas as 18 fotos estão em `img/personagens/` (quadradas, 800×800, .jpg).
+Para trocar uma foto, substitua o arquivo com o mesmo nome abaixo.
 
 | Arquivo | Personagem |
 |---|---|
