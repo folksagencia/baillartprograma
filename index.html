@@ -619,7 +619,7 @@ const ioFr = new IntersectionObserver(es => es.forEach(e => e.target.classList.t
 $$('.fr').forEach(f => ioFr.observe(f));
 $$('.ph img').forEach(img => {
   img.addEventListener('load', () => { img.hidden = false; const t = img.parentNode.querySelector('.todo'); if (t) t.remove(); });
-  img.addEventListener('error', () => img.remove());
+  img.addEventListener('error', () => { const alt = img.dataset.src.split('/').pop(); if (!img.dataset.alt) { img.dataset.alt = 1; img.src = alt; } else img.remove(); });
   img.src = img.dataset.src;
 });
 }
