@@ -10,7 +10,7 @@ Site estático: um `index.html`, sem build.
 4. Deploy. Cada novo commit publica sozinho.
 
 ## Fotos dos personagens
-Todas as 18 fotos estão em `img/personagens/` (quadradas, 800×800, .jpg).
+Todas as 19 fotos estão em `img/personagens/` (quadradas, 800×800, .jpg).
 Para trocar uma foto, substitua o arquivo com o mesmo nome abaixo.
 
 | Arquivo | Personagem |
@@ -33,6 +33,7 @@ Para trocar uma foto, substitua o arquivo com o mesmo nome abaixo.
 | foto-16.jpg | Destaques ballet |
 | foto-17.jpg | Destaques jazz |
 | foto-18.jpg | Destaques sapateado |
+| foto-19.jpg | Maurice |
 
 ## Prévia no WhatsApp
 A capa da prévia é `img/og-capa.jpg` (1200×630). Título: **Baillart | A Mais Bela das Feras**.
